@@ -2,7 +2,7 @@
 
 Epoch and node name: epoch 9, ext-12
 
-Public pool address: NOT VERIFIED. The validator identity address is not a verified public pool address and is intentionally not substituted here.
+Public pool address: `-1:16324b18f105d73e5c791984c055269a45405bb799d5950b168024a32063e22f` (same address recorded as the ext-12 public pool address in the accepted R1 report).
 
 Election ID and observed UTC interval: Election ID NOT VERIFIED. Term 10 began at 2026-12-15 00:00 UTC. Exact R10 observation end time NOT RECORDED.
 
@@ -33,7 +33,7 @@ Read check (UTC, successes/20, median/p95, first and last heads): NOT RECORDED. 
 
 Coordinated load window (if any, host observations before and after): NOT RECORDED. No complete R10 coordinated-load observation set is available.
 
-Incident or unresolved item:
+Incident or unresolved item: NOT RUN — the available R10 records do not contain a complete incident assessment; the evidence gaps listed below remain unresolved.
 - Public pool address and exact Election ID remain unverified.
 - Pre-election host snapshot and wallet balance were not recorded.
 - Stake-related message delivery and reply processing were verified, but Elector acceptance remains unverified.
