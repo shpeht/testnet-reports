@@ -20,7 +20,7 @@ Incident or unresolved item: Consensus signature participation deteriorated duri
 
 ```sh
 ip -o link show | awk '{print $2, $4, $5}'
-ping -M do -s 1440 -c 5 1.1.1.1
+ping -M do -s 1440 -c 5 "$(getent ahostsv4 example.com | awk 'NR==1 {print $1}')"
 nstat -az | grep -E 'UdpRcvbufErrors|UdpSndbufErrors|UdpInErrors'
 uptime; nproc
 vmstat 1 5
